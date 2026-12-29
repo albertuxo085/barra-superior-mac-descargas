@@ -1,0 +1,5 @@
+firma=74531d6dcb3e21ac2ea565bacfef74a314819a3658d675b8c0ba82c33d5ab06e9c955dedd465ad3795bb4ba3d7eefa244d57dfe797dde68c3ba9cb8f5c28ed65
+version=2.10.0
+sha256=82ac4befa8a35d6dcd597893426548c26b81bcd7226edf881dbecef8c3e4c83d
+bytes=9382912
+notas=Pantalla de bloqueo Mac, actualizaciones firmadas y herramientas de Windows en el Launchpad
