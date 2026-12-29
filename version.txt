@@ -1,5 +1,5 @@
-firma=09ca4e7aadcb1dafd59659c2c970e1b49f00a00da6d3a0f32435637b66f79e45a9bd1d93c29033b547801b1fae250beeac84814a347474ccb7ba11946b00e812
-version=2.10.1
-sha256=cac598c0657bc018868b663386fa96a97aa017bb11db625219e94117eaaaa1b1
+firma=6d8e6576dd6f4ff72c389e0d33c4a5f025d2f5bf6ab4762981500603fc559785edc3f3767b24bac81988a04c2474dc14e3929730843488e71490b3769a24fb69
+version=2.10.2
+sha256=56b2a237d884522cd2cb95a4b103b668371c661c684c367b4c71460e2224176f
 bytes=9383424
-notas=Arregla la pantalla de bloqueo Mac: ya no se quita al mover el raton
+notas=Mostrar escritorio funciona tambien con un programa de control remoto abierto
