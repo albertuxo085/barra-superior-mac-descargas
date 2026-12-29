@@ -1,5 +1,5 @@
-firma=74531d6dcb3e21ac2ea565bacfef74a314819a3658d675b8c0ba82c33d5ab06e9c955dedd465ad3795bb4ba3d7eefa244d57dfe797dde68c3ba9cb8f5c28ed65
-version=2.10.0
-sha256=82ac4befa8a35d6dcd597893426548c26b81bcd7226edf881dbecef8c3e4c83d
-bytes=9382912
-notas=Pantalla de bloqueo Mac, actualizaciones firmadas y herramientas de Windows en el Launchpad
+firma=09ca4e7aadcb1dafd59659c2c970e1b49f00a00da6d3a0f32435637b66f79e45a9bd1d93c29033b547801b1fae250beeac84814a347474ccb7ba11946b00e812
+version=2.10.1
+sha256=cac598c0657bc018868b663386fa96a97aa017bb11db625219e94117eaaaa1b1
+bytes=9383424
+notas=Arregla la pantalla de bloqueo Mac: ya no se quita al mover el raton
